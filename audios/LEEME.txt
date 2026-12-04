@@ -1,0 +1,34 @@
+Pon aquí los audios con estos nombres exactos (sin tildes, en minúsculas).
+Pueden ser .mp3 (recomendado), .m4a, .wav, .ogg o .mp4.
+
+Fondo musical
+  fondo-musical-1.mp3        -> Fondo musical 1
+  fondo-musical-2.mp3        -> Fondo musical 2
+
+Escena 1 - Taller de José
+  introduccion.mp3           -> Introducción
+  jirafales-don-ramon.mp3    -> Jirafales - Don Ramón
+
+Escena 2 - María
+  dialogo-maria.mp3          -> Diálogo de María
+  presencia-de-dios-1.mp3    -> Presencia de Dios (parte 1)
+  presencia-de-dios-2.mp3    -> Presencia de Dios (parte 2)
+
+Escena 3 - Las chismosas
+  narrador-1.mp3             -> Diálogo del narrador (parte 1)
+  fondo-cumbia.mp3           -> Fondo cumbia
+  mary-es-mi-amor.mp3        -> Mary es mi amor
+  narrador-2.mp3             -> Diálogo del narrador (parte 2)
+
+Escena 4 - José y el ángel
+  audio-triste.mp3           -> Audio triste: Por qué me haces llorar
+  sueno-de-jose.mp3          -> Sueño de José
+  voz-del-angel.mp3          -> Voz del ángel
+  decision-de-jose.mp3       -> La decisión de José (diálogo del narrador)
+
+Escena 5 - Cierre
+  jose-busca-a-maria.mp3     -> José en busca de María (música)
+  dialogo-final.mp3          -> Diálogo final (narrador)
+
+El serrucho, el martillo, el burro y el pozo
+ya vienen dentro de index.html: no necesitan archivo.
